@@ -9,4 +9,13 @@ For Example: SUBLEQ => subtract and branch if equal or less
 
 SUBLEQ(A, B, C)
 
-## Programming FPGA using Verilog
+### Programming FPGA using Verilog
+MicroStevie CPU is a module in Verilog
+What are inputs/outputs of a CPU?
+=> Based on 8-Bit Computer and the 6502 Processor. 
+There are data lines and address lines and a clock line. 
+
+### Architecture
+- The MicroStevie CPU
+- some RAM
+- a clock
