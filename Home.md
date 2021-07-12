@@ -19,3 +19,9 @@ There are data lines and address lines and a clock line.
 - The MicroStevie CPU
 - some RAM
 - a clock
+
+### MicroStevie Architecture
+- ProgrammCounter, with jump cabability
+- ALU, capable of Subtraction
+- some branching mechanism, maybe flags?
+- some registers
