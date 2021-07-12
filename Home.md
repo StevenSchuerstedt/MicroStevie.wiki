@@ -8,3 +8,5 @@ There is only one instruction needed for universal computation (=> Turing comple
 For Example: SUBLEQ => subtract and branch if equal or less
 
 SUBLEQ(A, B, C)
+
+## Programming FPGA using Verilog
