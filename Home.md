@@ -20,6 +20,10 @@ There are data lines and address lines and a clock line.
 - some RAM
 - a clock
 
+## RAM 
+standard RAM with write enable and output enable control signals and some address and data lines. Implemented in a Verilog Module. 
+=> Write and test all modules seperatly
+
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
 - ALU, capable of Subtraction
