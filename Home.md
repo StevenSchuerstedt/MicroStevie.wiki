@@ -23,6 +23,8 @@ There are data lines and address lines and a clock line.
 ## RAM 
 standard RAM with write enable and output enable control signals and some address and data lines. Implemented in a Verilog Module. 
 => Write and test all modules seperatly
+ToDo:
+- finish RAM Module, write/read value with oe and we
 
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
