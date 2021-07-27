@@ -27,6 +27,7 @@ standard RAM with write enable and output enable control signals and some addres
 => fixed stupid ram bug, reading values from ram and initalizing ram works 
 ToDo:
 - write values to ram using basys3 input and read the value back
+=> dont do this, its pretty inefficient to write ram (address + data) using only limited switches, initialize ram with software
 
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
