@@ -23,8 +23,10 @@ There are data lines and address lines and a clock line.
 ## RAM 
 standard RAM with write enable and output enable control signals and some address and data lines. Implemented in a Verilog Module. 
 => Write and test all modules seperatly
+
+=> fixed stupid ram bug, reading values from ram and initalizing ram works 
 ToDo:
-- finish RAM Module, write/read value with oe and we
+- write values to ram using basys3 input and read the value back
 
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
