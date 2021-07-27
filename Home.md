@@ -29,6 +29,11 @@ ToDo:
 - write values to ram using basys3 input and read the value back
 => dont do this, its pretty inefficient to write ram (address + data) using only limited switches, initialize ram with software
 
+## ALU
+TODO
+## Program Counter
+TODO
+
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
 - ALU, capable of Subtraction
