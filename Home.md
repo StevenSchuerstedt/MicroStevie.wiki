@@ -9,6 +9,9 @@ For Example: SUBLEQ => subtract and branch if equal or less
 
 SUBLEQ(A, B, C)
 
+==> lets introduce some terminology
+
+
 ### Programming FPGA using Verilog
 MicroStevie CPU is a module in Verilog
 What are inputs/outputs of a CPU?
@@ -28,8 +31,10 @@ standard RAM with write enable and output enable control signals and some addres
 ToDo:
 - write values to ram using basys3 input and read the value back
 => dont do this, its pretty inefficient to write ram (address + data) using only limited switches, initialize ram with software
+byte addresable etc?
 
 ## ALU
+word size?
 TODO
 ## Program Counter
 TODO
