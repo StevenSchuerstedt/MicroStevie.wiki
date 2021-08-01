@@ -39,3 +39,8 @@ TODO
 - ALU, capable of Subtraction
 - some branching mechanism, maybe flags?
 - some registers
+
+### Input/Output
+only output for the beginning. Input is implicit by programming ram directly when initializing the fpga. 
+Output would be possible with specific command, or by using a specific address in memory. 
+Memory mapped Output. Have a specific address in ram always be displayed at the 7-segment. This way the subleq instruction alone is sufficient for output.
