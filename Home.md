@@ -41,6 +41,9 @@ TODO
 ## Program Counter
 TODO
 
+## Control Logic
+every module has control- and data signals. 
+
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
 - ALU, capable of Subtraction
