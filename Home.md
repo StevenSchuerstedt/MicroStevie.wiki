@@ -32,9 +32,11 @@ ToDo:
 - write values to ram using basys3 input and read the value back
 => dont do this, its pretty inefficient to write ram (address + data) using only limited switches, initialize ram with software
 byte addresable etc?
+address space: total number of addressable entrys, e.g. 2^address size
+addressability: how many bits in each location
 
 ## ALU
-word size?
+word size? what is the size of one operand the alu can operate on? 
 TODO
 ## Program Counter
 TODO
