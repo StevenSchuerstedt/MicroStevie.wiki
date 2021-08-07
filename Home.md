@@ -13,6 +13,12 @@ SUBLEQ(A, B, C)
 
 ==> lets introduce some terminology
 
+ToDo:
+- fetch cylce working ...?
+- simple execution cycle, to just subtract two values in ram
+- treat instrunction as 2 parameters, pointers into ram
+- IR needs to be changed so first and second parameter can be outputted to bus
+- change control logic, to load first parameter into MAR, output RAM, load into A register, repeat for B, and finally output ALU result
 
 ### Programming FPGA using Verilog
 MicroStevie CPU is a module in Verilog
@@ -43,6 +49,7 @@ Simple counter
 
 ## Control Logic
 every module has control- and data signals. The control logic is the heart of the cpu. It controls the flow of the modules, so they all can work together. 
+Fetch cycle, execution cycle
 
 ## Registers
 Two general purpose registers, tied directly to the alu A and B. A memory address register and a instruction register. 
