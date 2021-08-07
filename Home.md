@@ -44,6 +44,9 @@ Simple counter
 ## Control Logic
 every module has control- and data signals. The control logic is the heart of the cpu. It controls the flow of the modules, so they all can work together. 
 
+## Registers
+Two general purpose registers, tied directly to the alu A and B. A memory address register and a instruction register. 
+
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
 - ALU, capable of Subtraction
