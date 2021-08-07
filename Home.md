@@ -49,6 +49,7 @@ Simple counter
 
 ## Control Logic
 every module has control- and data signals. The control logic is the heart of the cpu. It controls the flow of the modules, so they all can work together. 
+control signals are stored in memory, microprogrammed
 Fetch cycle, execution cycle
 
 ## Registers
