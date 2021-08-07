@@ -30,21 +30,19 @@ standard RAM with write enable and output enable control signals and some addres
 => Write and test all modules seperatly
 
 => fixed stupid ram bug, reading values from ram and initalizing ram works 
-ToDo:
-- write values to ram using basys3 input and read the value back
-=> dont do this, its pretty inefficient to write ram (address + data) using only limited switches, initialize ram with software
+initialize ram with software
 byte addresable etc?
 address space: total number of addressable entrys, e.g. 2^address size
 addressability: how many bits in each location
 
 ## ALU
 word size? what is the size of one operand the alu can operate on? 
-TODO
+For our OISC we only need the alu to do subtraction. thats pretty easy. Also there needs to be a way to indicate if the value is <= 0, so we need a flags mechanism for that.
 ## Program Counter
-TODO
+Simple counter
 
 ## Control Logic
-every module has control- and data signals. 
+every module has control- and data signals. The control logic is the heart of the cpu. It controls the flow of the modules, so they all can work together. 
 
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
