@@ -20,6 +20,8 @@ ToDo:
 - IR needs to be changed so first and second parameter can be outputted to bus
 - change control logic, to load first parameter into MAR, output RAM, load into A register, repeat for B, and finally output ALU result
 
+![](https://github.com/StevenSchuerstedt/MicroStevie/blob/main/images/architecture_topLevel.png)
+
 ### Programming FPGA using Verilog
 MicroStevie CPU is a module in Verilog
 What are inputs/outputs of a CPU?
