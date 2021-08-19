@@ -23,6 +23,10 @@ if(Ram[b] <= 0)
 ToDo:
 - fetch cylce working ...?
 - simple execution cycle working, to subtract two values in ram...?
+- dont save result of subtraction in A register, but in RAM at correct address
+- test multiple cycles of commands, to test simple subtraction machine
+- if everything is ok, add the last missing piece, branching mechanism
+
 ### subtract cycle
 Data width = 16, Address width = 8
 
