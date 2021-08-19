@@ -15,19 +15,15 @@ SUBLEQ(A, B, C)
 
 ToDo:
 - fetch cylce working ...?
-- simple execution cycle, to just subtract two values in ram
-- treat instrunction as 2 parameters, pointers into ram
-- IR needs to be changed so first and second parameter can be outputted to bus
-- change control logic, to load first parameter into MAR, output RAM, load into A register, repeat for B, and finally output ALU result
-
+- simple execution cycle working, to subtract two values in ram...?
 ### subtract cycle
 Data width = 16, Address width = 8
 
 Program in Ram: 
 [0] == address of 2 values in ram to subtract 
-=> 8 bit + 8 bit, 4 5 
-[4] = value
-[5] = value 
+=> 8 bit + 8 bit address
+00000010 00000011
+ram[2], ram[3]
 
 
 ![](https://github.com/StevenSchuerstedt/MicroStevie/blob/main/images/architecture_topLevel.png)
