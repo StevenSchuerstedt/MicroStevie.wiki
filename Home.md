@@ -10,6 +10,9 @@ A von Neumann execution Model (data and instructions are in memory, sequential p
 For Example: SUBLEQ => subtract and branch if equal or less
 
 SUBLEQ(A, B, C)
+Ram[b] = Ram[b] - Ram[a]
+if(Ram[b] <= 0)
+   goto b
 
 ==> lets introduce some terminology
 
