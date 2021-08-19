@@ -66,6 +66,7 @@ Fetch cycle, execution cycle
 
 ## Registers
 Two general purpose registers, tied directly to the alu A and B. A memory address register and a instruction register. 
+A special IR register, to ouput the first or second half of the register content, to get the address of the two operands.
 
 ### MicroStevie Architecture
 - ProgrammCounter, with jump cabability
