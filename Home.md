@@ -28,7 +28,7 @@ ToDo:
 
 Branching:
 - if result in ram is <= 0, transfer control to third parameter
-- check display of negative numbers in ram? can alu do that?
+- check display of negative numbers in ram? can alu do that? => looks fine
 - add a flags register, enable flags register if alu negative signal is on
 - make IR wider to hold 3 parameters e.g. 24 bits
 - also change bus size etc
