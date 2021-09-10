@@ -16,7 +16,7 @@ Ram[b] = Ram[b] - Ram[a]
 
 if(Ram[b] <= 0)
 
-   goto b
+   goto c
 
 ==> lets introduce some terminology
 
