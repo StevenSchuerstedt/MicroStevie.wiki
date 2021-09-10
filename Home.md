@@ -23,9 +23,18 @@ if(Ram[b] <= 0)
 ToDo:
 - fetch cylce working ...?
 - simple execution cycle working, to subtract two values in ram...?
-- dont save result of subtraction in A register, but in RAM at correct address
-- test multiple cycles of commands, to test simple subtraction machine
-- if everything is ok, add the last missing piece, branching mechanism
+- multiple subtract cycles working
+- now add the last missing piece, branching mechanism
+
+Branching:
+- if result in ram is <= 0, transfer control to third parameter
+- check display of negative numbers in ram? can alu do that?
+- add a flags register, enable flags register if alu negative signal is on
+- make IR wider to hold 3 parameters e.g. 24 bits
+- also change bus size etc
+- add flags register as input for control logic
+- add a final branching control step if flags register is on
+- read third parameter in program counter count value to transfer program control
 
 ### subtract cycle
 Data width = 16, Address width = 8
