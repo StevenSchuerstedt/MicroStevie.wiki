@@ -21,20 +21,15 @@ if(Ram[b] <= 0)
 ==> lets introduce some terminology
 
 ToDo:
-- fetch cylce working ...?
-- simple execution cycle working, to subtract two values in ram...?
-- multiple subtract cycles working
-- now add the last missing piece, branching mechanism
+- whole execution cycle working?
+- simple programs run correctly (double a number, divide by 2)
+- write some more elaborate programs (a * b)
+- add output to the cpu via 7 segment display
+- memory mapped io, write to one memory address to be always display by 7 seg
+- test design on real fpga hardware
+- ???
+- profit! done
 
-Branching:
-- if result in ram is <= 0, transfer control to third parameter
-- check display of negative numbers in ram? can alu do that? => looks fine
-- add a flags register, enable flags register if alu negative signal is on
-- make IR wider to hold 3 parameters e.g. 24 bits
-- also change bus size etc
-- add flags register as input for control logic
-- add a final branching control step if flags register is on
-- read third parameter in program counter count value to transfer program control
 
 ### subtract cycle
 Data width = 16, Address width = 8
