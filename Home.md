@@ -23,7 +23,7 @@ if(Ram[b] <= 0)
 ToDo:
 - whole execution cycle working?
 - simple programs run correctly (double a number, divide by 2)
-- write some more elaborate programs (a * b)
+- write some more elaborate programs (a * b), continous program, fibonacci numbers, prime numbers
 - add output to the cpu via 7 segment display
 - memory mapped io, write to one memory address to be always display by 7 seg
 - test design on real fpga hardware
