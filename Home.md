@@ -21,6 +21,10 @@ if(Ram[b] <= 0)
 ==> lets introduce some terminology
 
 ToDo:
+- everything seems to work pretty good
+- prim numbers program
+- finish article on website
+- thing about future work (but dont do it..)
 - whole execution cycle working?
 - simple programs run correctly (double a number, divide by 2)
 - write some more elaborate programs (a * b), continous program, fibonacci numbers, prime numbers
